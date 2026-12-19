@@ -6,4 +6,18 @@
 
 ---
 
-![Snake animation](https://raw.githubusercontent.com/mscazmy/mscazmy/output/github-snake.svg)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D contribution graph" src="./profile-3d-contrib/profile-green-animate.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmed-azeez/ahmed-azeez/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmed-azeez/ahmed-azeez/output/github-snake.svg" />
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/ahmed-azeez/ahmed-azeez/output/github-snake.svg" />
+  </picture>
+</p>
